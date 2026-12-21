@@ -1,0 +1,431 @@
+{
+  "mode": "historical_replay",
+  "exported_at": "2026-12-11T07:00:00+05:30",
+  "evaluated_at": "2026-12-11T16:40:00+05:30",
+  "results": [
+    {
+      "email_id": "m01",
+      "language": "en",
+      "ticket_id": "SR-40112",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "consolidated",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "later_contact"
+      ],
+      "risk_flags": [],
+      "superseded_by": "m15",
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m02",
+      "language": "en",
+      "ticket_id": null,
+      "ticket_found": false,
+      "ticket_status": null,
+      "decision": "human_review",
+      "priority": "normal",
+      "intent": "refund",
+      "reason_codes": [
+        "refund"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m03",
+      "language": "en",
+      "ticket_id": "SR-39877",
+      "ticket_found": true,
+      "ticket_status": "closed",
+      "decision": "human_review",
+      "priority": "high",
+      "intent": "complaint",
+      "reason_codes": [
+        "complaint",
+        "sensitive_identifier"
+      ],
+      "risk_flags": [
+        "sensitive_identifier"
+      ],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m04",
+      "language": "hinglish",
+      "ticket_id": "SR-40130",
+      "ticket_found": true,
+      "ticket_status": "unassigned",
+      "decision": "suggested_reply",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "exact_ticket_match",
+        "unassigned"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": "Namaste,\n\nSR-40130 ke liye abhi technician assign nahi hua hai. Visit ki date abhi tay nahi hai.\n\nKelvin Home Appliances Support",
+      "requires_approval": true
+    },
+    {
+      "email_id": "m05",
+      "language": "en",
+      "ticket_id": "SR-40087",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "suggested_reply",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "exact_ticket_match",
+        "scheduled"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": "Hi,\n\nOur latest record shows a visit for SR-40087 on 12 December 2026, during the 02:00 PM - 05:00 PM IST window.\n\nKelvin Home Appliances Support",
+      "requires_approval": true
+    },
+    {
+      "email_id": "m06",
+      "language": "en",
+      "ticket_id": null,
+      "ticket_found": false,
+      "ticket_status": null,
+      "decision": "non_support",
+      "priority": "normal",
+      "intent": "vendor_invoice",
+      "reason_codes": [
+        "vendor_invoice"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m07",
+      "language": "en",
+      "ticket_id": "SR-40112",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "consolidated",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "later_contact"
+      ],
+      "risk_flags": [],
+      "superseded_by": "m15",
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m08",
+      "language": "en",
+      "ticket_id": "SR-40141",
+      "ticket_found": true,
+      "ticket_status": "awaiting_documents",
+      "decision": "human_review",
+      "priority": "high",
+      "intent": "warranty_documents",
+      "reason_codes": [
+        "warranty_documents",
+        "sensitive_identifier",
+        "attachments_unavailable"
+      ],
+      "risk_flags": [
+        "sensitive_identifier",
+        "attachments_unavailable"
+      ],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m09",
+      "language": "en",
+      "ticket_id": "SR-40155",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "suggested_reply",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "exact_ticket_match",
+        "scheduled"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": "Hi,\n\nOur latest record shows a visit for SR-40155 on 15 December 2026, during the 10:00 AM - 01:00 PM IST window.\n\nKelvin Home Appliances Support",
+      "requires_approval": true
+    },
+    {
+      "email_id": "m10",
+      "language": "en",
+      "ticket_id": "SR-40102",
+      "ticket_found": true,
+      "ticket_status": "awaiting_part",
+      "decision": "suggested_reply",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "exact_ticket_match",
+        "awaiting_part"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": "Hi,\n\nWe're waiting for a part for SR-40102. No visit date is recorded yet.\n\nKelvin Home Appliances Support",
+      "requires_approval": true
+    },
+    {
+      "email_id": "m11",
+      "language": "en",
+      "ticket_id": null,
+      "ticket_found": false,
+      "ticket_status": null,
+      "decision": "human_review",
+      "priority": "urgent",
+      "intent": "product_safety",
+      "reason_codes": [
+        "product_safety"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m12",
+      "language": "en",
+      "ticket_id": "SR-40099",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "consolidated",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "later_contact"
+      ],
+      "risk_flags": [],
+      "superseded_by": "m22",
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m13",
+      "language": "en",
+      "ticket_id": "SR-40126",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "human_review",
+      "priority": "normal",
+      "intent": "cancellation",
+      "reason_codes": [
+        "cancellation"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m14",
+      "language": "en",
+      "ticket_id": null,
+      "ticket_found": false,
+      "ticket_status": null,
+      "decision": "human_review",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "incomplete_or_missing_reference"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m15",
+      "language": "en",
+      "ticket_id": "SR-40112",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "human_review",
+      "priority": "high",
+      "intent": "complaint",
+      "reason_codes": [
+        "complaint"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m16",
+      "language": "en",
+      "ticket_id": null,
+      "ticket_found": false,
+      "ticket_status": null,
+      "decision": "non_support",
+      "priority": "normal",
+      "intent": "sales",
+      "reason_codes": [
+        "sales"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m17",
+      "language": "en",
+      "ticket_id": "SR-40144",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "suggested_reply",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "exact_ticket_match",
+        "scheduled"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": "Hi,\n\nOur latest record shows a visit for SR-40144 on 12 December 2026, during the 02:00 PM - 05:00 PM IST window.\n\nKelvin Home Appliances Support",
+      "requires_approval": true
+    },
+    {
+      "email_id": "m18",
+      "language": "en",
+      "ticket_id": null,
+      "ticket_found": false,
+      "ticket_status": null,
+      "decision": "human_review",
+      "priority": "normal",
+      "intent": "refund",
+      "reason_codes": [
+        "refund"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m19",
+      "language": "en",
+      "ticket_id": "SR-40118",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "suggested_reply",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "exact_ticket_match",
+        "scheduled"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": "Hi,\n\nOur latest record shows a visit for SR-40118 on 13 December 2026, during the 10:00 AM - 01:00 PM IST window.\n\nKelvin Home Appliances Support",
+      "requires_approval": true
+    },
+    {
+      "email_id": "m20",
+      "language": "en",
+      "ticket_id": "SR-40093",
+      "ticket_found": true,
+      "ticket_status": "closed",
+      "decision": "human_review",
+      "priority": "high",
+      "intent": "misconduct",
+      "reason_codes": [
+        "misconduct"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m21",
+      "language": "en",
+      "ticket_id": "SR-40160",
+      "ticket_found": false,
+      "ticket_status": null,
+      "decision": "human_review",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "missing_from_export"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m22",
+      "language": "en",
+      "ticket_id": "SR-40099",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "suggested_reply",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "exact_ticket_match",
+        "scheduled"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": "Hi,\n\nOur latest record shows a visit for SR-40099 on 12 December 2026, during the 10:00 AM - 01:00 PM IST window.\n\nKelvin Home Appliances Support",
+      "requires_approval": true
+    },
+    {
+      "email_id": "m23",
+      "language": "en",
+      "ticket_id": null,
+      "ticket_found": false,
+      "ticket_status": null,
+      "decision": "human_review",
+      "priority": "normal",
+      "intent": "installation",
+      "reason_codes": [
+        "installation"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": null,
+      "requires_approval": true
+    },
+    {
+      "email_id": "m24",
+      "language": "hinglish",
+      "ticket_id": "SR-40133",
+      "ticket_found": true,
+      "ticket_status": "scheduled",
+      "decision": "suggested_reply",
+      "priority": "normal",
+      "intent": "service_status",
+      "reason_codes": [
+        "exact_ticket_match",
+        "scheduled"
+      ],
+      "risk_flags": [],
+      "superseded_by": null,
+      "suggested_reply": "Namaste,\n\nHamare record ke mutabik, SR-40133 ki visit 14 December 2026 ko 02:00 PM - 05:00 PM IST ke liye scheduled hai.\n\nKelvin Home Appliances Support",
+      "requires_approval": true
+    }
+  ]
+}
