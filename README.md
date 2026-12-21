@@ -2,6 +2,10 @@
 
 Kelvin's three agents handle about 1,800 emails a week. This local pilot prepares routine service replies and puts urgent cases first. It uses the supplied fictional inbox. It never sends mail, updates tickets or contacts a model. Every draft requires an agent to verify identity and current service details.
 
+[Watch the 27-second walkthrough](https://raw.githubusercontent.com/Avijit2103/kelvin-inbox-review/main/walkthrough.mp4) · Captioned MP4, 1.4 MB
+
+See the urgent safety report, check a draft against its ticket and route it to an agent for confirmation.
+
 [Client note](CLIENT_NOTE.md) · [All 24 decisions and drafts](output/results.json) · [Original sample](https://hiring.id8devhub.com/datasets/client-inbox.json)
 
 Run the full batch from the project root with Python 3.11+ and no dependencies.
